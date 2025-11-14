@@ -1,7 +1,0 @@
-{
-  "/dashboard/dokter/utama/page": "app/dashboard/dokter/utama/page.js",
-  "/dashboard/dokter/settings/info/page": "app/dashboard/dokter/settings/info/page.js",
-  "/dashboard/dokter/settings/privacy/page": "app/dashboard/dokter/settings/privacy/page.js",
-  "/dashboard/dokter/settings/notif/page": "app/dashboard/dokter/settings/notif/page.js",
-  "/dashboard/dokter/settings/about/page": "app/dashboard/dokter/settings/about/page.js"
-}
