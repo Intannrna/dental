@@ -251,7 +251,7 @@ const treatmentData = {
 
         {/* Footer */}
         <div style={{ textAlign: 'center', color: '#999', fontSize: '12px', marginTop: '32px' }}>
-          © 2025 RoxyDenCare Platform untuk ...
+          © 2025 RoxyDental. Platform untuk kesehatan gigi dan mulut.
         </div>
       </div>
     </div>

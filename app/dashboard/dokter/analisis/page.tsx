@@ -194,7 +194,7 @@ const AnalisisPage: React.FC = () => {
           </div>
         </div>
 
-        <footer className="text-center text-muted py-3 mt-4">© 2025 RosyDental. Platform untuk perawatan gigi modern.</footer>
+        <footer className="text-center text-muted py-3 mt-4">© 2025 RoxyDental. Platform untuk kesehatan gigi dan mulut.</footer>
       </div>
     </div>
   );

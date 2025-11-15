@@ -157,18 +157,58 @@ export default function PasswordPage() {
       )}
 
       {/* Modal Konfirmasi */}
-      {showConfirmModal && (
-        <div className="modal-backdrop">
-          <div className="modal-card">
-            <h5>Konfirmasi</h5>
-            <p>Yakin ingin mengubah password?</p>
-            <div className="d-flex justify-content-end mt-3">
-              <button className="btn btn-secondary me-2" onClick={() => setShowConfirmModal(false)}>Batal</button>
-              <button className="btn btn-primary" onClick={confirmChangePassword}>Ya</button>
-            </div>
+    {showConfirmModal && (
+      <div className="modal-backdrop">
+        <div className="modal-card modal-confirm">
+          <p>Anda yakin ingin mengubah password?</p>
+          <div className="d-flex justify-content-center gap-3 mt-4">
+            <button className="btn btn-confirm" onClick={confirmChangePassword}>Ubah Password</button>
+            <button className="btn btn-cancel" onClick={() => setShowConfirmModal(false)}>Batalkan</button>
           </div>
         </div>
-      )}
+      </div>
+    )}
+
+    <style jsx>{`
+    .modal-card.modal-confirm {
+      text-align: center;
+      padding: 32px 24px;
+      border-radius: 12px;
+      max-width: 400px;
+      width: 90%;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    }
+
+    .modal-card.modal-confirm p {
+      font-size: 1.2rem;
+      color: #d63384;
+      font-weight: 500;
+      margin-bottom: 24px;
+    }
+
+    .btn-confirm {
+      background-color: #d63384;
+      color: white;
+      padding: 10px 24px;
+      border-radius: 8px;
+      border: none;
+      font-weight: 500;
+    }
+
+    .btn-cancel {
+      background-color: #ff8cc1;
+      color: white;
+      padding: 10px 24px;
+      border-radius: 8px;
+      border: none;
+      font-weight: 500;
+    }
+
+    .btn-confirm:hover, .btn-cancel:hover {
+      opacity: 0.9;
+    }
+    `}</style>
+
 
       {/* Modal Sukses */}
       {showSuccessModal && (

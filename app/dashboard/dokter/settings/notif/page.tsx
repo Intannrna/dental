@@ -89,11 +89,6 @@ export default function NotifikasiPage() {
               <button className="btn-save">Simpan Pengaturan</button>
             </div>
 
-            {/* FOOTER */}
-            <footer className="text-center">
-              © 2025 RoxyDental. Platform untuk kesehatan & konsultasi dokter gigi.
-            </footer>
-
           </div>
         </div>
       </div>

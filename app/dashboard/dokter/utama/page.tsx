@@ -162,7 +162,7 @@ export default function DashboardDokterUtama() {
         </div>
 
         <p className="footer-text text-center mt-4">
-          © 2025 RoxyDental Platform untuk kesehatan gigi dan mulut.
+         © 2025 RoxyDental. Platform untuk kesehatan gigi dan mulut.
         </p>
       </div>
     </div>

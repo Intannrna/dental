@@ -337,7 +337,7 @@ export default function ProfilDokterPage() {
         <div className="container text-center">
           <p className="mb-0 text-muted small">
             <i className="bi bi-shield-check me-2"></i>
-            © 2025 RoxyDental — Platform Tenaga Medis
+            © 2025 RoxyDental. Platform untuk kesehatan gigi dan mulut.
           </p>
         </div>
       </footer>

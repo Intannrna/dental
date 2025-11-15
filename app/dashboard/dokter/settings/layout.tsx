@@ -13,9 +13,6 @@ export default function SettingsLayout({ children }: { children: React.ReactNode
           </div>
         </div>
       </main>
-      <footer style={{ textAlign: 'center', padding: 12, color: '#aaa' }}>
-        © 2025 RoxyDental. Platform untuk .....
-      </footer>
     </>
   );
 }

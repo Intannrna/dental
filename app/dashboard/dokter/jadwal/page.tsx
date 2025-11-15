@@ -149,7 +149,7 @@ const KalenderPage: React.FC = () => {
         </div>
       </div>
 
-      <footer className="text-center text-muted py-2 small">© 2025 RoxyDental. Platform untuk ....</footer>
+      <footer className="text-center text-muted py-2 small">© 2025 RoxyDental. Platform untuk kesehatan gigi dan mulut.</footer>
     </div>
   );
 };

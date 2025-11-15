@@ -99,27 +99,37 @@ export default function RekamPage() {
             </thead>
 
             <tbody>
-              {filtered.map((row) => (
-                <tr key={row.id}>
-                  <td className="fw-semibold">{row.id}</td>
-                  <td className="text-muted">{row.noId}</td>
-                  <td>{row.nama}</td>
-                  <td>{row.tanggal}</td>
-                  <td>{row.dokter}</td>
-                  <td>{row.diagnosis}</td>
-                  <td>{row.tindakan}</td>
-                  <td>{row.cabang}</td>
-                  <td>
-                    <button
-                      className="detail-btn"
-                      onClick={() => router.push(`/rekam/${row.id}`)}
-                    >
-                      Detail
-                    </button>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
+  {filtered.length > 0 ? (
+    filtered.map((row, index) => (
+      <tr key={row.id ?? index} className="table-row">
+        <td className="fw-semibold">{row.id}</td>
+        <td className="text-muted">{row.noId}</td>
+        <td className="fw-semibold">{row.nama}</td>
+        <td>{row.tanggal}</td>
+        <td>{row.dokter}</td>
+        <td>{row.diagnosis}</td>
+        <td>{row.tindakan}</td>
+        <td>{row.cabang}</td>
+        <td>
+          <button
+            className="detail-btn"
+            onClick={() => router.push(`dashboard/dokter/pasien/dataMedis/${row.id}`)}
+
+          >
+            Detail
+          </button>
+        </td>
+      </tr>
+    ))
+  ) : (
+    <tr>
+      <td colSpan={9} className="text-center py-4 text-muted">
+  Tidak ada data ditemukan
+</td>
+    </tr>
+  )}
+</tbody>
+
 
           </table>
         </div>

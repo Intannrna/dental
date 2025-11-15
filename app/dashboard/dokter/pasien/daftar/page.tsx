@@ -153,7 +153,7 @@ export default function AntrianPage() {
 
       {/* Footer */}
       <footer className="footer-pink text-center py-3 mt-5">
-        <small>© 2025 RoxyDental. Platform untuk kesehatan gigi 🌸</small>
+        <small>© 2025 RoxyDental. Platform untuk kesehatan gigi dan mulut.</small>
       </footer>
     </div>
   );

@@ -243,7 +243,7 @@ export default function KeuanganPage() {
         </div>
 
         <footer className="footer text-center py-3 text-secondary">
-          © 2025 RoxyDental. Platform untuk ....
+          © 2025 RoxyDental. Platform untuk kesehatan gigi dan mulut.
         </footer>
       </div>
     </>
